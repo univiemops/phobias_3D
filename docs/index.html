@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D Spider Stimulus Catalog</title>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">University of Vienna, Faculty of Psychology · University of Applied Sciences St. Pölten</p>
+      <h1>3D Spider Stimulus Catalog</h1>
+      <p class="lead">114 photograph-based 3D spider models, each with its source photo, a download link and
+        human ratings of fear, disgust and approach. Built for research on arachnophobia and exposure therapy.</p>
+      <p class="links">
+        <a href="https://github.com/univiemops/phobias_3D">GitHub repository</a>
+        <a href="https://github.com/univiemops/phobias_3D/blob/main/REPORT.md">Research report</a>
+        <a href="https://github.com/univiemops/phobias_3D/raw/main/data/manifest.csv">manifest.csv</a>
+        <a href="https://github.com/univiemops/phobias_3D/raw/main/data/preprocessed_human_ratings.csv">Ratings (CSV)</a>
+      </p>
+      <p class="stats" id="stats"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Filter and sort">
+      <input id="search" type="search" placeholder="Search by ID, e.g. Sp_004" aria-label="Search by ID">
+      <select id="sort" aria-label="Sort by">
+        <option value="id">Sort: ID</option>
+        <option value="fear">Sort: fear</option>
+        <option value="disgust">Sort: disgust</option>
+        <option value="approach_fear">Sort: approach fear</option>
+        <option value="approach_avoidance">Sort: approach avoidance</option>
+      </select>
+      <button id="dir" type="button" aria-label="Toggle sort direction">Ascending</button>
+      <span id="count" class="count"></span>
+    </section>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+
+    <section class="about repo">
+      <h2>What is in the repository</h2>
+      <p>Everything on this page comes from the
+        <a href="https://github.com/univiemops/phobias_3D">phobias_3D repository</a>:</p>
+      <ul class="tree">
+        <li><code>data/models/tripo/</code> 114 curated 3D spider models (<code>.glb</code>, 2K textures, no PBR)</li>
+        <li><code>data/source_images/</code> the 114 source photographs the models were generated from</li>
+        <li><code>data/preprocessed_human_ratings.csv</code> human ratings per participant and image: fear, disgust, approach fear, approach avoidance</li>
+        <li><code>data/manifest.csv</code> one row per model with processing notes and model quality</li>
+        <li><code>data/models/handmade/</code> one hand-made model (<code>Spider_Anim.glb</code>), not part of the 114</li>
+        <li><code>Dissimilarity_and_MDS_arachnophobia/</code> similarity-judgment and MDS data for 314 spider images (own README)</li>
+        <li><code>3DViewer/</code> local web app for inspecting photo and model side by side, with ratings (run it with <code>npm install</code> and <code>npm run dev</code>)</li>
+        <li><code>REPORT.md</code> research report on selection, 3D generation and quality control</li>
+        <li><code>docs/</code> this catalog page</li>
+      </ul>
+    </section>
+
+    <section class="about">
+      <h2>About the data</h2>
+      <p>Models were generated from single photographs with Tripo 3D (GLB, 2K textures, no PBR) and curated
+        manually. Source photographs and ratings come from the
+        <a href="https://doi.org/10.3389/fpsyg.2024.1327367">SpiDa dataset</a> (Karner et al., 2024; images from Zhang et al., 2025); see the <a href="https://github.com/univiemops/phobias_3D/blob/main/REPORT.md">research report</a>.
+        Ratings are means and standard deviations across 152 participants on a 0–100 scale; approach ratings were
+        collected from a subset of participants (n is shown on hover).</p>
+    </section>
+  </main>
+
+  <dialog id="viewer">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <h3 id="viewer-title"></h3>
+    <div class="viewer-body">
+      <img id="viewer-photo" alt="Source photograph">
+      <div class="model-wrap">
+        <model-viewer id="mv" camera-controls auto-rotate shadow-intensity="0.6" exposure="1" alt="3D spider model"></model-viewer>
+        <p id="mv-status" class="status"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="wrap foot">
+    <p>Data and models: University of Vienna, Department of Cognition, Emotion and Methods in Psychology, and University of Applied Sciences St. Pölten.
+      Images: Zhang et al. (2025), <i>Scientific Data</i> 12:284. Images and ratings: SpiDa dataset, Karner et al. (2024), <i>Frontiers in Psychology</i> 15:1327367.</p>
+  </footer>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
