@@ -1,0 +1,3194 @@
+[
+ {
+  "id": "Sp_004",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 24.6,
+    "sd": 35.8,
+    "n": 96
+   },
+   "disgust": {
+    "mean": 30.0,
+    "sd": 40.5,
+    "n": 96
+   },
+   "approach_fear": {
+    "mean": 24.3,
+    "sd": 38.4,
+    "n": 48
+   },
+   "approach_avoidance": {
+    "mean": 25.9,
+    "sd": 35.6,
+    "n": 48
+   }
+  }
+ },
+ {
+  "id": "Sp_006",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.7,
+  "ratings": {
+   "fear": {
+    "mean": 31.9,
+    "sd": 41.3,
+    "n": 102
+   },
+   "disgust": {
+    "mean": 32.8,
+    "sd": 41.7,
+    "n": 102
+   },
+   "approach_fear": {
+    "mean": 22.3,
+    "sd": 36.6,
+    "n": 43
+   },
+   "approach_avoidance": {
+    "mean": 34.8,
+    "sd": 41.6,
+    "n": 59
+   }
+  }
+ },
+ {
+  "id": "Sp_009",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.2,
+  "ratings": {
+   "fear": {
+    "mean": 28.8,
+    "sd": 35.0,
+    "n": 88
+   },
+   "disgust": {
+    "mean": 30.4,
+    "sd": 36.8,
+    "n": 88
+   },
+   "approach_fear": {
+    "mean": 26.0,
+    "sd": 35.5,
+    "n": 46
+   },
+   "approach_avoidance": {
+    "mean": 19.8,
+    "sd": 32.3,
+    "n": 42
+   }
+  }
+ },
+ {
+  "id": "Sp_010",
+  "processing": "Optimized",
+  "quality": "Good",
+  "glb_mb": 29.1,
+  "ratings": {
+   "fear": {
+    "mean": 26.7,
+    "sd": 34.7,
+    "n": 112
+   },
+   "disgust": {
+    "mean": 31.8,
+    "sd": 37.5,
+    "n": 112
+   },
+   "approach_fear": {
+    "mean": 29.2,
+    "sd": 36.2,
+    "n": 51
+   },
+   "approach_avoidance": {
+    "mean": 21.4,
+    "sd": 32.2,
+    "n": 61
+   }
+  }
+ },
+ {
+  "id": "Sp_012",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.2,
+  "ratings": {
+   "fear": {
+    "mean": 25.5,
+    "sd": 36.6,
+    "n": 102
+   },
+   "disgust": {
+    "mean": 27.8,
+    "sd": 38.1,
+    "n": 102
+   },
+   "approach_fear": {
+    "mean": 18.9,
+    "sd": 33.1,
+    "n": 43
+   },
+   "approach_avoidance": {
+    "mean": 24.2,
+    "sd": 34.7,
+    "n": 59
+   }
+  }
+ },
+ {
+  "id": "Sp_013",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 19.3,
+    "sd": 27.9,
+    "n": 109
+   },
+   "disgust": {
+    "mean": 22.6,
+    "sd": 31.2,
+    "n": 109
+   },
+   "approach_fear": {
+    "mean": 16.0,
+    "sd": 28.4,
+    "n": 46
+   },
+   "approach_avoidance": {
+    "mean": 16.1,
+    "sd": 24.9,
+    "n": 63
+   }
+  }
+ },
+ {
+  "id": "Sp_014",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.5,
+  "ratings": {
+   "fear": {
+    "mean": 38.0,
+    "sd": 38.9,
+    "n": 127
+   },
+   "disgust": {
+    "mean": 43.3,
+    "sd": 42.0,
+    "n": 127
+   },
+   "approach_fear": {
+    "mean": 34.0,
+    "sd": 38.0,
+    "n": 66
+   },
+   "approach_avoidance": {
+    "mean": 36.7,
+    "sd": 37.7,
+    "n": 61
+   }
+  }
+ },
+ {
+  "id": "Sp_019",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.1,
+  "ratings": {
+   "fear": {
+    "mean": 26.3,
+    "sd": 31.7,
+    "n": 131
+   },
+   "disgust": {
+    "mean": 30.9,
+    "sd": 34.2,
+    "n": 131
+   },
+   "approach_fear": {
+    "mean": 22.4,
+    "sd": 30.1,
+    "n": 60
+   },
+   "approach_avoidance": {
+    "mean": 24.9,
+    "sd": 32.0,
+    "n": 71
+   }
+  }
+ },
+ {
+  "id": "Sp_021",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 20.4,
+    "sd": 29.8,
+    "n": 110
+   },
+   "disgust": {
+    "mean": 25.3,
+    "sd": 32.4,
+    "n": 110
+   },
+   "approach_fear": {
+    "mean": 17.6,
+    "sd": 27.3,
+    "n": 47
+   },
+   "approach_avoidance": {
+    "mean": 15.1,
+    "sd": 25.4,
+    "n": 63
+   }
+  }
+ },
+ {
+  "id": "Sp_022",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.8,
+  "ratings": {
+   "fear": {
+    "mean": 23.4,
+    "sd": 32.8,
+    "n": 111
+   },
+   "disgust": {
+    "mean": 27.5,
+    "sd": 34.9,
+    "n": 111
+   },
+   "approach_fear": {
+    "mean": 30.8,
+    "sd": 39.8,
+    "n": 60
+   },
+   "approach_avoidance": {
+    "mean": 21.7,
+    "sd": 31.9,
+    "n": 51
+   }
+  }
+ },
+ {
+  "id": "Sp_025",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 26.6,
+    "sd": 38.4,
+    "n": 97
+   },
+   "disgust": {
+    "mean": 31.3,
+    "sd": 40.1,
+    "n": 97
+   },
+   "approach_fear": {
+    "mean": 18.7,
+    "sd": 30.3,
+    "n": 54
+   },
+   "approach_avoidance": {
+    "mean": 27.2,
+    "sd": 38.4,
+    "n": 43
+   }
+  }
+ },
+ {
+  "id": "Sp_027",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.5,
+  "ratings": {
+   "fear": {
+    "mean": 58.3,
+    "sd": 29.5,
+    "n": 84
+   },
+   "disgust": {
+    "mean": 64.6,
+    "sd": 28.4,
+    "n": 84
+   },
+   "approach_fear": {
+    "mean": 47.7,
+    "sd": 35.3,
+    "n": 43
+   },
+   "approach_avoidance": {
+    "mean": 43.6,
+    "sd": 30.6,
+    "n": 41
+   }
+  }
+ },
+ {
+  "id": "Sp_028",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.8,
+  "ratings": {
+   "fear": {
+    "mean": 66.3,
+    "sd": 31.1,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 71.1,
+    "sd": 29.8,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 61.8,
+    "sd": 35.1,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 53.6,
+    "sd": 36.7,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_030",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.2,
+  "ratings": {
+   "fear": {
+    "mean": 51.1,
+    "sd": 36.2,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 57.6,
+    "sd": 35.1,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 47.9,
+    "sd": 35.1,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 40.7,
+    "sd": 34.8,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_031",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.0,
+  "ratings": {
+   "fear": {
+    "mean": 66.1,
+    "sd": 30.9,
+    "n": 24
+   },
+   "disgust": {
+    "mean": 73.6,
+    "sd": 26.1,
+    "n": 24
+   },
+   "approach_fear": {
+    "mean": 72.1,
+    "sd": 37.5,
+    "n": 11
+   },
+   "approach_avoidance": {
+    "mean": 55.1,
+    "sd": 32.7,
+    "n": 13
+   }
+  }
+ },
+ {
+  "id": "Sp_033",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.1,
+  "ratings": {
+   "fear": {
+    "mean": 33.4,
+    "sd": 25.7,
+    "n": 90
+   },
+   "disgust": {
+    "mean": 37.3,
+    "sd": 26.6,
+    "n": 90
+   },
+   "approach_fear": {
+    "mean": 30.8,
+    "sd": 30.4,
+    "n": 48
+   },
+   "approach_avoidance": {
+    "mean": 35.5,
+    "sd": 26.1,
+    "n": 42
+   }
+  }
+ },
+ {
+  "id": "Sp_034",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.3,
+  "ratings": {
+   "fear": {
+    "mean": 34.7,
+    "sd": 30.7,
+    "n": 29
+   },
+   "disgust": {
+    "mean": 37.3,
+    "sd": 29.7,
+    "n": 29
+   },
+   "approach_fear": {
+    "mean": 31.7,
+    "sd": 30.3,
+    "n": 11
+   },
+   "approach_avoidance": {
+    "mean": 30.6,
+    "sd": 33.8,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_035",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.5,
+  "ratings": {
+   "fear": {
+    "mean": 39.2,
+    "sd": 31.6,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 48.1,
+    "sd": 30.2,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 34.2,
+    "sd": 30.2,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 38.9,
+    "sd": 30.7,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_036",
+  "processing": "Optimized",
+  "quality": "Good",
+  "glb_mb": 28.0,
+  "ratings": {
+   "fear": {
+    "mean": 45.0,
+    "sd": 25.8,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 48.7,
+    "sd": 26.7,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 29.1,
+    "sd": 28.5,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 35.9,
+    "sd": 27.6,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_037",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 72.1,
+    "sd": 25.2,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 76.9,
+    "sd": 18.9,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 62.5,
+    "sd": 30.9,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 50.1,
+    "sd": 29.3,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_038",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.2,
+  "ratings": {
+   "fear": {
+    "mean": 40.4,
+    "sd": 28.0,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 48.9,
+    "sd": 28.2,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 30.9,
+    "sd": 29.1,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 42.7,
+    "sd": 32.2,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_039",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.6,
+  "ratings": {
+   "fear": {
+    "mean": 56.4,
+    "sd": 29.2,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 60.0,
+    "sd": 30.8,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 37.8,
+    "sd": 32.7,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 62.6,
+    "sd": 27.7,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_040",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 39.7,
+  "ratings": {
+   "fear": {
+    "mean": 75.7,
+    "sd": 25.8,
+    "n": 50
+   },
+   "disgust": {
+    "mean": 75.4,
+    "sd": 24.9,
+    "n": 50
+   },
+   "approach_fear": {
+    "mean": 55.0,
+    "sd": 34.6,
+    "n": 26
+   },
+   "approach_avoidance": {
+    "mean": 57.0,
+    "sd": 37.0,
+    "n": 24
+   }
+  }
+ },
+ {
+  "id": "Sp_041",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.7,
+  "ratings": {
+   "fear": {
+    "mean": 54.8,
+    "sd": 32.0,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 59.2,
+    "sd": 30.8,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 39.6,
+    "sd": 36.5,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 43.6,
+    "sd": 35.5,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_044",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 59.5,
+    "sd": 31.5,
+    "n": 35
+   },
+   "disgust": {
+    "mean": 66.2,
+    "sd": 28.5,
+    "n": 35
+   },
+   "approach_fear": {
+    "mean": 48.4,
+    "sd": 31.9,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 55.4,
+    "sd": 37.5,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_045",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.5,
+  "ratings": {
+   "fear": {
+    "mean": 42.8,
+    "sd": 25.3,
+    "n": 32
+   },
+   "disgust": {
+    "mean": 55.0,
+    "sd": 27.6,
+    "n": 32
+   },
+   "approach_fear": {
+    "mean": 43.6,
+    "sd": 32.0,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 31.4,
+    "sd": 21.7,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_046",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.4,
+  "ratings": {
+   "fear": {
+    "mean": 40.8,
+    "sd": 30.3,
+    "n": 69
+   },
+   "disgust": {
+    "mean": 50.3,
+    "sd": 30.2,
+    "n": 69
+   },
+   "approach_fear": {
+    "mean": 28.2,
+    "sd": 25.0,
+    "n": 34
+   },
+   "approach_avoidance": {
+    "mean": 37.2,
+    "sd": 31.1,
+    "n": 35
+   }
+  }
+ },
+ {
+  "id": "Sp_049",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.0,
+  "ratings": {
+   "fear": {
+    "mean": 54.7,
+    "sd": 30.2,
+    "n": 43
+   },
+   "disgust": {
+    "mean": 66.3,
+    "sd": 27.5,
+    "n": 43
+   },
+   "approach_fear": {
+    "mean": 44.3,
+    "sd": 32.0,
+    "n": 18
+   },
+   "approach_avoidance": {
+    "mean": 42.6,
+    "sd": 31.9,
+    "n": 25
+   }
+  }
+ },
+ {
+  "id": "Sp_051",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 41.4,
+    "sd": 27.4,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 45.8,
+    "sd": 26.5,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 39.5,
+    "sd": 30.1,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 28.8,
+    "sd": 22.9,
+    "n": 17
+   }
+  }
+ },
+ {
+  "id": "Sp_053",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 54.2,
+    "sd": 30.7,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 60.8,
+    "sd": 27.7,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 41.2,
+    "sd": 34.3,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 34.5,
+    "sd": 31.2,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_054",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.5,
+  "ratings": {
+   "fear": {
+    "mean": 52.8,
+    "sd": 33.4,
+    "n": 47
+   },
+   "disgust": {
+    "mean": 55.6,
+    "sd": 31.6,
+    "n": 47
+   },
+   "approach_fear": {
+    "mean": 49.1,
+    "sd": 32.6,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 39.9,
+    "sd": 34.9,
+    "n": 26
+   }
+  }
+ },
+ {
+  "id": "Sp_061",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.4,
+  "ratings": {
+   "fear": {
+    "mean": 52.4,
+    "sd": 30.1,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 61.1,
+    "sd": 30.4,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 35.1,
+    "sd": 29.7,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 49.9,
+    "sd": 36.6,
+    "n": 14
+   }
+  }
+ },
+ {
+  "id": "Sp_062",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.3,
+  "ratings": {
+   "fear": {
+    "mean": 61.6,
+    "sd": 31.3,
+    "n": 45
+   },
+   "disgust": {
+    "mean": 68.7,
+    "sd": 27.2,
+    "n": 45
+   },
+   "approach_fear": {
+    "mean": 44.5,
+    "sd": 34.3,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 63.2,
+    "sd": 32.0,
+    "n": 23
+   }
+  }
+ },
+ {
+  "id": "Sp_064",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.7,
+  "ratings": {
+   "fear": {
+    "mean": 36.7,
+    "sd": 25.3,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 43.0,
+    "sd": 26.3,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 32.9,
+    "sd": 27.7,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 36.4,
+    "sd": 32.3,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_065",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.0,
+  "ratings": {
+   "fear": {
+    "mean": 69.1,
+    "sd": 27.4,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 79.4,
+    "sd": 19.8,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 43.5,
+    "sd": 34.9,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 54.8,
+    "sd": 35.4,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_066",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.0,
+  "ratings": {
+   "fear": {
+    "mean": 60.5,
+    "sd": 32.0,
+    "n": 35
+   },
+   "disgust": {
+    "mean": 70.1,
+    "sd": 27.8,
+    "n": 35
+   },
+   "approach_fear": {
+    "mean": 57.6,
+    "sd": 34.6,
+    "n": 14
+   },
+   "approach_avoidance": {
+    "mean": 55.2,
+    "sd": 35.3,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_068",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.7,
+  "ratings": {
+   "fear": {
+    "mean": 57.8,
+    "sd": 27.7,
+    "n": 33
+   },
+   "disgust": {
+    "mean": 66.6,
+    "sd": 27.9,
+    "n": 33
+   },
+   "approach_fear": {
+    "mean": 50.9,
+    "sd": 34.0,
+    "n": 14
+   },
+   "approach_avoidance": {
+    "mean": 45.5,
+    "sd": 28.6,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_069",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 74.1,
+    "sd": 22.9,
+    "n": 27
+   },
+   "disgust": {
+    "mean": 79.0,
+    "sd": 24.7,
+    "n": 27
+   },
+   "approach_fear": {
+    "mean": 65.7,
+    "sd": 36.0,
+    "n": 11
+   },
+   "approach_avoidance": {
+    "mean": 66.0,
+    "sd": 34.0,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_073",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.5,
+  "ratings": {
+   "fear": {
+    "mean": 63.6,
+    "sd": 31.0,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 67.2,
+    "sd": 27.2,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 58.9,
+    "sd": 37.6,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 50.3,
+    "sd": 27.1,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_083",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.0,
+  "ratings": {
+   "fear": {
+    "mean": 50.0,
+    "sd": 29.7,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 58.9,
+    "sd": 29.7,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 46.9,
+    "sd": 35.2,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 49.9,
+    "sd": 27.6,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_084",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.5,
+  "ratings": {
+   "fear": {
+    "mean": 62.0,
+    "sd": 32.0,
+    "n": 34
+   },
+   "disgust": {
+    "mean": 64.6,
+    "sd": 32.6,
+    "n": 34
+   },
+   "approach_fear": {
+    "mean": 48.7,
+    "sd": 36.7,
+    "n": 14
+   },
+   "approach_avoidance": {
+    "mean": 59.1,
+    "sd": 32.4,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_086",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.1,
+  "ratings": {
+   "fear": {
+    "mean": 53.6,
+    "sd": 28.7,
+    "n": 31
+   },
+   "disgust": {
+    "mean": 70.8,
+    "sd": 24.6,
+    "n": 31
+   },
+   "approach_fear": {
+    "mean": 42.4,
+    "sd": 29.0,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 58.9,
+    "sd": 33.0,
+    "n": 15
+   }
+  }
+ },
+ {
+  "id": "Sp_089",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.4,
+  "ratings": {
+   "fear": {
+    "mean": 63.1,
+    "sd": 34.0,
+    "n": 45
+   },
+   "disgust": {
+    "mean": 71.4,
+    "sd": 30.5,
+    "n": 45
+   },
+   "approach_fear": {
+    "mean": 50.9,
+    "sd": 35.7,
+    "n": 24
+   },
+   "approach_avoidance": {
+    "mean": 68.5,
+    "sd": 36.6,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_091",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.7,
+  "ratings": {
+   "fear": {
+    "mean": 72.5,
+    "sd": 28.2,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 75.2,
+    "sd": 27.4,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 55.0,
+    "sd": 39.2,
+    "n": 15
+   },
+   "approach_avoidance": {
+    "mean": 58.7,
+    "sd": 33.2,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_092",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 42.6,
+    "sd": 26.9,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 51.4,
+    "sd": 29.8,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 39.1,
+    "sd": 32.6,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 35.0,
+    "sd": 29.7,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_097",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.6,
+  "ratings": {
+   "fear": {
+    "mean": 67.6,
+    "sd": 23.3,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 80.6,
+    "sd": 20.9,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 52.6,
+    "sd": 36.8,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 46.6,
+    "sd": 29.2,
+    "n": 22
+   }
+  }
+ },
+ {
+  "id": "Sp_100",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 79.6,
+    "sd": 24.9,
+    "n": 35
+   },
+   "disgust": {
+    "mean": 88.0,
+    "sd": 20.5,
+    "n": 35
+   },
+   "approach_fear": {
+    "mean": 69.5,
+    "sd": 34.7,
+    "n": 14
+   },
+   "approach_avoidance": {
+    "mean": 63.5,
+    "sd": 35.4,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_103",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.1,
+  "ratings": {
+   "fear": {
+    "mean": 39.7,
+    "sd": 31.4,
+    "n": 84
+   },
+   "disgust": {
+    "mean": 46.8,
+    "sd": 31.3,
+    "n": 84
+   },
+   "approach_fear": {
+    "mean": 36.3,
+    "sd": 31.8,
+    "n": 42
+   },
+   "approach_avoidance": {
+    "mean": 25.8,
+    "sd": 26.4,
+    "n": 42
+   }
+  }
+ },
+ {
+  "id": "Sp_105",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.4,
+  "ratings": {
+   "fear": {
+    "mean": 65.0,
+    "sd": 29.4,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 69.0,
+    "sd": 29.4,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 42.9,
+    "sd": 32.2,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 61.3,
+    "sd": 35.0,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_106",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 46.0,
+    "sd": 33.3,
+    "n": 76
+   },
+   "disgust": {
+    "mean": 53.5,
+    "sd": 32.5,
+    "n": 76
+   },
+   "approach_fear": {
+    "mean": 37.9,
+    "sd": 32.6,
+    "n": 44
+   },
+   "approach_avoidance": {
+    "mean": 40.4,
+    "sd": 35.4,
+    "n": 32
+   }
+  }
+ },
+ {
+  "id": "Sp_107",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.8,
+  "ratings": {
+   "fear": {
+    "mean": 65.6,
+    "sd": 27.2,
+    "n": 34
+   },
+   "disgust": {
+    "mean": 69.8,
+    "sd": 27.3,
+    "n": 34
+   },
+   "approach_fear": {
+    "mean": 48.7,
+    "sd": 30.5,
+    "n": 14
+   },
+   "approach_avoidance": {
+    "mean": 54.8,
+    "sd": 36.3,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_108",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.0,
+  "ratings": {
+   "fear": {
+    "mean": 63.9,
+    "sd": 28.7,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 70.4,
+    "sd": 27.9,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 53.1,
+    "sd": 37.0,
+    "n": 14
+   },
+   "approach_avoidance": {
+    "mean": 49.5,
+    "sd": 32.3,
+    "n": 25
+   }
+  }
+ },
+ {
+  "id": "Sp_112",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.0,
+  "ratings": {
+   "fear": {
+    "mean": 47.4,
+    "sd": 31.3,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 57.5,
+    "sd": 30.4,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 43.9,
+    "sd": 34.7,
+    "n": 18
+   },
+   "approach_avoidance": {
+    "mean": 34.8,
+    "sd": 29.3,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_116",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.1,
+  "ratings": {
+   "fear": {
+    "mean": 70.8,
+    "sd": 24.2,
+    "n": 35
+   },
+   "disgust": {
+    "mean": 85.3,
+    "sd": 17.4,
+    "n": 35
+   },
+   "approach_fear": {
+    "mean": 57.2,
+    "sd": 38.6,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 62.3,
+    "sd": 39.3,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_119",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.7,
+  "ratings": {
+   "fear": {
+    "mean": 58.8,
+    "sd": 26.4,
+    "n": 45
+   },
+   "disgust": {
+    "mean": 69.2,
+    "sd": 27.4,
+    "n": 45
+   },
+   "approach_fear": {
+    "mean": 50.7,
+    "sd": 33.0,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 47.3,
+    "sd": 29.3,
+    "n": 22
+   }
+  }
+ },
+ {
+  "id": "Sp_124",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 69.4,
+    "sd": 27.5,
+    "n": 47
+   },
+   "disgust": {
+    "mean": 73.2,
+    "sd": 28.4,
+    "n": 47
+   },
+   "approach_fear": {
+    "mean": 53.3,
+    "sd": 33.5,
+    "n": 27
+   },
+   "approach_avoidance": {
+    "mean": 59.6,
+    "sd": 35.8,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_128",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.1,
+  "ratings": {
+   "fear": {
+    "mean": 71.9,
+    "sd": 30.5,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 82.9,
+    "sd": 23.7,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 72.5,
+    "sd": 33.9,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 60.8,
+    "sd": 32.0,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_129",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 62.2,
+    "sd": 29.0,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 65.0,
+    "sd": 25.0,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 46.8,
+    "sd": 32.6,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 55.9,
+    "sd": 34.6,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_130",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 33.1,
+    "sd": 24.2,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 39.2,
+    "sd": 23.7,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 30.7,
+    "sd": 34.1,
+    "n": 18
+   },
+   "approach_avoidance": {
+    "mean": 28.2,
+    "sd": 28.3,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_132",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.4,
+  "ratings": {
+   "fear": {
+    "mean": 65.5,
+    "sd": 28.1,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 62.3,
+    "sd": 31.0,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 49.1,
+    "sd": 37.6,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 40.2,
+    "sd": 30.0,
+    "n": 24
+   }
+  }
+ },
+ {
+  "id": "Sp_134",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 45.5,
+    "sd": 33.1,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 60.2,
+    "sd": 27.5,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 34.2,
+    "sd": 33.0,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 42.3,
+    "sd": 35.8,
+    "n": 22
+   }
+  }
+ },
+ {
+  "id": "Sp_142",
+  "processing": "Optimized",
+  "quality": "Good",
+  "glb_mb": 28.7,
+  "ratings": {
+   "fear": {
+    "mean": 76.6,
+    "sd": 27.2,
+    "n": 43
+   },
+   "disgust": {
+    "mean": 81.2,
+    "sd": 25.0,
+    "n": 43
+   },
+   "approach_fear": {
+    "mean": 71.6,
+    "sd": 32.6,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 58.5,
+    "sd": 34.8,
+    "n": 26
+   }
+  }
+ },
+ {
+  "id": "Sp_148",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.4,
+  "ratings": {
+   "fear": {
+    "mean": 66.8,
+    "sd": 31.2,
+    "n": 43
+   },
+   "disgust": {
+    "mean": 72.1,
+    "sd": 27.4,
+    "n": 43
+   },
+   "approach_fear": {
+    "mean": 40.5,
+    "sd": 33.1,
+    "n": 27
+   },
+   "approach_avoidance": {
+    "mean": 48.2,
+    "sd": 39.2,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_149",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.8,
+  "ratings": {
+   "fear": {
+    "mean": 63.7,
+    "sd": 28.8,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 71.3,
+    "sd": 28.2,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 55.0,
+    "sd": 38.1,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 42.2,
+    "sd": 29.5,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_151",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 52.7,
+    "sd": 38.0,
+    "n": 35
+   },
+   "disgust": {
+    "mean": 61.8,
+    "sd": 38.0,
+    "n": 35
+   },
+   "approach_fear": {
+    "mean": 39.9,
+    "sd": 38.2,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 53.9,
+    "sd": 34.9,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_153",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.7,
+  "ratings": {
+   "fear": {
+    "mean": 49.5,
+    "sd": 27.8,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 57.8,
+    "sd": 29.8,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 38.5,
+    "sd": 29.0,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 41.3,
+    "sd": 32.2,
+    "n": 23
+   }
+  }
+ },
+ {
+  "id": "Sp_154",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.8,
+  "ratings": {
+   "fear": {
+    "mean": 65.3,
+    "sd": 27.0,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 67.7,
+    "sd": 27.2,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 42.3,
+    "sd": 36.3,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 50.0,
+    "sd": 33.3,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_156",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.1,
+  "ratings": {
+   "fear": {
+    "mean": 45.2,
+    "sd": 32.5,
+    "n": 73
+   },
+   "disgust": {
+    "mean": 52.9,
+    "sd": 30.8,
+    "n": 73
+   },
+   "approach_fear": {
+    "mean": 38.8,
+    "sd": 34.0,
+    "n": 44
+   },
+   "approach_avoidance": {
+    "mean": 31.1,
+    "sd": 30.3,
+    "n": 29
+   }
+  }
+ },
+ {
+  "id": "Sp_159",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 79.1,
+    "sd": 24.4,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 83.3,
+    "sd": 22.0,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 66.1,
+    "sd": 36.3,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 65.2,
+    "sd": 31.5,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_161",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.4,
+  "ratings": {
+   "fear": {
+    "mean": 67.2,
+    "sd": 28.2,
+    "n": 38
+   },
+   "disgust": {
+    "mean": 73.6,
+    "sd": 30.2,
+    "n": 38
+   },
+   "approach_fear": {
+    "mean": 66.0,
+    "sd": 33.6,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 56.8,
+    "sd": 34.3,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_163",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.8,
+  "ratings": {
+   "fear": {
+    "mean": 50.2,
+    "sd": 32.5,
+    "n": 44
+   },
+   "disgust": {
+    "mean": 59.0,
+    "sd": 31.2,
+    "n": 44
+   },
+   "approach_fear": {
+    "mean": 40.8,
+    "sd": 34.1,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 43.0,
+    "sd": 35.8,
+    "n": 22
+   }
+  }
+ },
+ {
+  "id": "Sp_169",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.2,
+  "ratings": {
+   "fear": {
+    "mean": 67.1,
+    "sd": 32.6,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 69.8,
+    "sd": 30.1,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 49.3,
+    "sd": 39.0,
+    "n": 18
+   },
+   "approach_avoidance": {
+    "mean": 40.4,
+    "sd": 36.8,
+    "n": 23
+   }
+  }
+ },
+ {
+  "id": "Sp_171",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.1,
+  "ratings": {
+   "fear": {
+    "mean": 54.9,
+    "sd": 25.5,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 65.0,
+    "sd": 23.2,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 46.9,
+    "sd": 31.5,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 49.3,
+    "sd": 36.7,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_177",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.4,
+  "ratings": {
+   "fear": {
+    "mean": 55.2,
+    "sd": 32.1,
+    "n": 46
+   },
+   "disgust": {
+    "mean": 63.3,
+    "sd": 29.2,
+    "n": 46
+   },
+   "approach_fear": {
+    "mean": 45.6,
+    "sd": 37.6,
+    "n": 18
+   },
+   "approach_avoidance": {
+    "mean": 40.6,
+    "sd": 28.1,
+    "n": 28
+   }
+  }
+ },
+ {
+  "id": "Sp_180",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 69.5,
+    "sd": 27.9,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 74.1,
+    "sd": 24.9,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 48.1,
+    "sd": 33.5,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 60.3,
+    "sd": 35.0,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_182",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.7,
+  "ratings": {
+   "fear": {
+    "mean": 65.0,
+    "sd": 27.4,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 72.7,
+    "sd": 29.0,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 45.1,
+    "sd": 32.1,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 56.3,
+    "sd": 28.0,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_183",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 51.3,
+    "sd": 32.2,
+    "n": 34
+   },
+   "disgust": {
+    "mean": 58.7,
+    "sd": 31.9,
+    "n": 34
+   },
+   "approach_fear": {
+    "mean": 39.3,
+    "sd": 26.7,
+    "n": 16
+   },
+   "approach_avoidance": {
+    "mean": 44.8,
+    "sd": 31.5,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_185",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 61.0,
+    "sd": 31.9,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 68.2,
+    "sd": 29.6,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 53.8,
+    "sd": 36.5,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 47.1,
+    "sd": 31.5,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_186",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.8,
+  "ratings": {
+   "fear": {
+    "mean": 55.0,
+    "sd": 34.3,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 55.2,
+    "sd": 31.8,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 41.7,
+    "sd": 33.0,
+    "n": 18
+   },
+   "approach_avoidance": {
+    "mean": 56.6,
+    "sd": 34.0,
+    "n": 23
+   }
+  }
+ },
+ {
+  "id": "Sp_188",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 50.5,
+    "sd": 27.6,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 65.9,
+    "sd": 23.8,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 41.3,
+    "sd": 28.2,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 47.8,
+    "sd": 29.5,
+    "n": 15
+   }
+  }
+ },
+ {
+  "id": "Sp_196",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.5,
+  "ratings": {
+   "fear": {
+    "mean": 45.0,
+    "sd": 29.5,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 53.4,
+    "sd": 29.6,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 35.0,
+    "sd": 32.9,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 44.9,
+    "sd": 34.8,
+    "n": 17
+   }
+  }
+ },
+ {
+  "id": "Sp_197",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.4,
+  "ratings": {
+   "fear": {
+    "mean": 72.2,
+    "sd": 28.3,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 73.4,
+    "sd": 31.5,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 58.6,
+    "sd": 35.1,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 55.8,
+    "sd": 37.4,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_201",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.3,
+  "ratings": {
+   "fear": {
+    "mean": 71.0,
+    "sd": 32.1,
+    "n": 30
+   },
+   "disgust": {
+    "mean": 68.6,
+    "sd": 30.5,
+    "n": 30
+   },
+   "approach_fear": {
+    "mean": 54.1,
+    "sd": 38.2,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 49.9,
+    "sd": 33.3,
+    "n": 13
+   }
+  }
+ },
+ {
+  "id": "Sp_204",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.9,
+  "ratings": {
+   "fear": {
+    "mean": 18.7,
+    "sd": 29.7,
+    "n": 76
+   },
+   "disgust": {
+    "mean": 22.6,
+    "sd": 32.4,
+    "n": 76
+   },
+   "approach_fear": {
+    "mean": 17.0,
+    "sd": 31.5,
+    "n": 41
+   },
+   "approach_avoidance": {
+    "mean": 9.6,
+    "sd": 23.6,
+    "n": 35
+   }
+  }
+ },
+ {
+  "id": "Sp_208",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.8,
+  "ratings": {
+   "fear": {
+    "mean": 61.5,
+    "sd": 32.2,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 68.0,
+    "sd": 29.7,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 57.3,
+    "sd": 38.9,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 43.6,
+    "sd": 32.0,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_209",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 48.7,
+    "sd": 28.1,
+    "n": 44
+   },
+   "disgust": {
+    "mean": 54.0,
+    "sd": 25.4,
+    "n": 44
+   },
+   "approach_fear": {
+    "mean": 24.4,
+    "sd": 24.9,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 41.9,
+    "sd": 30.9,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_210",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.2,
+  "ratings": {
+   "fear": {
+    "mean": 57.6,
+    "sd": 35.0,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 51.1,
+    "sd": 37.5,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 73.1,
+    "sd": 39.5,
+    "n": 15
+   },
+   "approach_avoidance": {
+    "mean": 68.1,
+    "sd": 40.0,
+    "n": 24
+   }
+  }
+ },
+ {
+  "id": "Sp_214",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.5,
+  "ratings": {
+   "fear": {
+    "mean": 44.3,
+    "sd": 30.2,
+    "n": 29
+   },
+   "disgust": {
+    "mean": 47.7,
+    "sd": 29.7,
+    "n": 29
+   },
+   "approach_fear": {
+    "mean": 44.0,
+    "sd": 32.1,
+    "n": 15
+   },
+   "approach_avoidance": {
+    "mean": 30.2,
+    "sd": 26.1,
+    "n": 14
+   }
+  }
+ },
+ {
+  "id": "Sp_225",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.4,
+  "ratings": {
+   "fear": {
+    "mean": 72.1,
+    "sd": 29.3,
+    "n": 76
+   },
+   "disgust": {
+    "mean": 76.4,
+    "sd": 26.6,
+    "n": 76
+   },
+   "approach_fear": {
+    "mean": 55.6,
+    "sd": 35.2,
+    "n": 47
+   },
+   "approach_avoidance": {
+    "mean": 68.0,
+    "sd": 35.5,
+    "n": 29
+   }
+  }
+ },
+ {
+  "id": "Sp_227",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 46.0,
+    "sd": 31.8,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 51.5,
+    "sd": 37.5,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 35.2,
+    "sd": 33.8,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 35.5,
+    "sd": 31.9,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_230",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.5,
+  "ratings": {
+   "fear": {
+    "mean": 46.0,
+    "sd": 27.1,
+    "n": 74
+   },
+   "disgust": {
+    "mean": 54.7,
+    "sd": 29.0,
+    "n": 74
+   },
+   "approach_fear": {
+    "mean": 34.9,
+    "sd": 33.2,
+    "n": 34
+   },
+   "approach_avoidance": {
+    "mean": 33.7,
+    "sd": 27.6,
+    "n": 40
+   }
+  }
+ },
+ {
+  "id": "Sp_232",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 58.1,
+    "sd": 29.8,
+    "n": 43
+   },
+   "disgust": {
+    "mean": 60.1,
+    "sd": 29.8,
+    "n": 43
+   },
+   "approach_fear": {
+    "mean": 32.5,
+    "sd": 32.3,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 44.6,
+    "sd": 32.3,
+    "n": 22
+   }
+  }
+ },
+ {
+  "id": "Sp_234",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.1,
+  "ratings": {
+   "fear": {
+    "mean": 71.0,
+    "sd": 28.3,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 80.3,
+    "sd": 27.6,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 62.4,
+    "sd": 35.6,
+    "n": 22
+   },
+   "approach_avoidance": {
+    "mean": 50.0,
+    "sd": 31.2,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_235",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.2,
+  "ratings": {
+   "fear": {
+    "mean": 55.8,
+    "sd": 27.2,
+    "n": 71
+   },
+   "disgust": {
+    "mean": 62.3,
+    "sd": 27.7,
+    "n": 71
+   },
+   "approach_fear": {
+    "mean": 34.0,
+    "sd": 28.0,
+    "n": 33
+   },
+   "approach_avoidance": {
+    "mean": 50.5,
+    "sd": 28.2,
+    "n": 38
+   }
+  }
+ },
+ {
+  "id": "Sp_236",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.9,
+  "ratings": {
+   "fear": {
+    "mean": 44.5,
+    "sd": 31.9,
+    "n": 41
+   },
+   "disgust": {
+    "mean": 53.6,
+    "sd": 30.0,
+    "n": 41
+   },
+   "approach_fear": {
+    "mean": 38.3,
+    "sd": 30.0,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 47.1,
+    "sd": 31.1,
+    "n": 20
+   }
+  }
+ },
+ {
+  "id": "Sp_244",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.2,
+  "ratings": {
+   "fear": {
+    "mean": 46.1,
+    "sd": 26.5,
+    "n": 66
+   },
+   "disgust": {
+    "mean": 52.4,
+    "sd": 27.0,
+    "n": 66
+   },
+   "approach_fear": {
+    "mean": 42.4,
+    "sd": 30.6,
+    "n": 27
+   },
+   "approach_avoidance": {
+    "mean": 39.6,
+    "sd": 30.2,
+    "n": 39
+   }
+  }
+ },
+ {
+  "id": "Sp_248",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 71.6,
+    "sd": 29.4,
+    "n": 45
+   },
+   "disgust": {
+    "mean": 73.2,
+    "sd": 30.3,
+    "n": 45
+   },
+   "approach_fear": {
+    "mean": 53.9,
+    "sd": 36.9,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 50.7,
+    "sd": 33.4,
+    "n": 25
+   }
+  }
+ },
+ {
+  "id": "Sp_249",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.7,
+  "ratings": {
+   "fear": {
+    "mean": 39.5,
+    "sd": 31.5,
+    "n": 93
+   },
+   "disgust": {
+    "mean": 42.2,
+    "sd": 32.0,
+    "n": 93
+   },
+   "approach_fear": {
+    "mean": 38.9,
+    "sd": 35.8,
+    "n": 47
+   },
+   "approach_avoidance": {
+    "mean": 33.1,
+    "sd": 32.0,
+    "n": 46
+   }
+  }
+ },
+ {
+  "id": "Sp_251",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.6,
+  "ratings": {
+   "fear": {
+    "mean": 38.9,
+    "sd": 27.4,
+    "n": 105
+   },
+   "disgust": {
+    "mean": 48.1,
+    "sd": 25.8,
+    "n": 105
+   },
+   "approach_fear": {
+    "mean": 33.6,
+    "sd": 28.8,
+    "n": 50
+   },
+   "approach_avoidance": {
+    "mean": 27.5,
+    "sd": 23.3,
+    "n": 55
+   }
+  }
+ },
+ {
+  "id": "Sp_256",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.6,
+  "ratings": {
+   "fear": {
+    "mean": 54.3,
+    "sd": 32.3,
+    "n": 42
+   },
+   "disgust": {
+    "mean": 68.3,
+    "sd": 27.5,
+    "n": 42
+   },
+   "approach_fear": {
+    "mean": 42.6,
+    "sd": 35.8,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 44.0,
+    "sd": 29.8,
+    "n": 25
+   }
+  }
+ },
+ {
+  "id": "Sp_260",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.7,
+  "ratings": {
+   "fear": {
+    "mean": 68.7,
+    "sd": 29.2,
+    "n": 46
+   },
+   "disgust": {
+    "mean": 79.9,
+    "sd": 21.6,
+    "n": 46
+   },
+   "approach_fear": {
+    "mean": 58.8,
+    "sd": 33.6,
+    "n": 29
+   },
+   "approach_avoidance": {
+    "mean": 62.6,
+    "sd": 37.2,
+    "n": 17
+   }
+  }
+ },
+ {
+  "id": "Sp_261",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.5,
+  "ratings": {
+   "fear": {
+    "mean": 60.2,
+    "sd": 30.9,
+    "n": 79
+   },
+   "disgust": {
+    "mean": 61.9,
+    "sd": 30.6,
+    "n": 79
+   },
+   "approach_fear": {
+    "mean": 47.6,
+    "sd": 36.8,
+    "n": 37
+   },
+   "approach_avoidance": {
+    "mean": 43.7,
+    "sd": 34.4,
+    "n": 42
+   }
+  }
+ },
+ {
+  "id": "Sp_263",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.8,
+  "ratings": {
+   "fear": {
+    "mean": 57.7,
+    "sd": 27.1,
+    "n": 43
+   },
+   "disgust": {
+    "mean": 71.5,
+    "sd": 22.0,
+    "n": 43
+   },
+   "approach_fear": {
+    "mean": 44.4,
+    "sd": 24.6,
+    "n": 20
+   },
+   "approach_avoidance": {
+    "mean": 51.5,
+    "sd": 30.1,
+    "n": 23
+   }
+  }
+ },
+ {
+  "id": "Sp_264",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.8,
+  "ratings": {
+   "fear": {
+    "mean": 60.8,
+    "sd": 29.3,
+    "n": 27
+   },
+   "disgust": {
+    "mean": 76.5,
+    "sd": 27.0,
+    "n": 27
+   },
+   "approach_fear": {
+    "mean": 38.2,
+    "sd": 34.0,
+    "n": 15
+   },
+   "approach_avoidance": {
+    "mean": 48.3,
+    "sd": 28.5,
+    "n": 12
+   }
+  }
+ },
+ {
+  "id": "Sp_286",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.1,
+  "ratings": {
+   "fear": {
+    "mean": 67.3,
+    "sd": 31.4,
+    "n": 46
+   },
+   "disgust": {
+    "mean": 75.7,
+    "sd": 28.3,
+    "n": 46
+   },
+   "approach_fear": {
+    "mean": 63.4,
+    "sd": 37.0,
+    "n": 19
+   },
+   "approach_avoidance": {
+    "mean": 56.3,
+    "sd": 36.4,
+    "n": 27
+   }
+  }
+ },
+ {
+  "id": "Sp_287",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.4,
+  "ratings": {
+   "fear": {
+    "mean": 66.5,
+    "sd": 28.5,
+    "n": 84
+   },
+   "disgust": {
+    "mean": 74.5,
+    "sd": 24.3,
+    "n": 84
+   },
+   "approach_fear": {
+    "mean": 54.9,
+    "sd": 35.0,
+    "n": 38
+   },
+   "approach_avoidance": {
+    "mean": 54.4,
+    "sd": 33.4,
+    "n": 46
+   }
+  }
+ },
+ {
+  "id": "Sp_289",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 28.5,
+  "ratings": {
+   "fear": {
+    "mean": 56.3,
+    "sd": 32.0,
+    "n": 39
+   },
+   "disgust": {
+    "mean": 73.5,
+    "sd": 25.9,
+    "n": 39
+   },
+   "approach_fear": {
+    "mean": 48.9,
+    "sd": 36.2,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 47.7,
+    "sd": 32.4,
+    "n": 16
+   }
+  }
+ },
+ {
+  "id": "Sp_293",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.0,
+  "ratings": {
+   "fear": {
+    "mean": 72.9,
+    "sd": 28.7,
+    "n": 36
+   },
+   "disgust": {
+    "mean": 77.9,
+    "sd": 26.2,
+    "n": 36
+   },
+   "approach_fear": {
+    "mean": 60.4,
+    "sd": 35.9,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 70.1,
+    "sd": 31.3,
+    "n": 13
+   }
+  }
+ },
+ {
+  "id": "Sp_294",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 30.5,
+  "ratings": {
+   "fear": {
+    "mean": 74.2,
+    "sd": 28.6,
+    "n": 35
+   },
+   "disgust": {
+    "mean": 79.3,
+    "sd": 27.3,
+    "n": 35
+   },
+   "approach_fear": {
+    "mean": 56.0,
+    "sd": 34.9,
+    "n": 17
+   },
+   "approach_avoidance": {
+    "mean": 58.2,
+    "sd": 31.5,
+    "n": 18
+   }
+  }
+ },
+ {
+  "id": "Sp_295",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.3,
+  "ratings": {
+   "fear": {
+    "mean": 70.5,
+    "sd": 28.3,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 74.5,
+    "sd": 25.5,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 50.2,
+    "sd": 34.4,
+    "n": 21
+   },
+   "approach_avoidance": {
+    "mean": 62.5,
+    "sd": 34.4,
+    "n": 19
+   }
+  }
+ },
+ {
+  "id": "Sp_296",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 29.8,
+  "ratings": {
+   "fear": {
+    "mean": 69.3,
+    "sd": 28.7,
+    "n": 37
+   },
+   "disgust": {
+    "mean": 71.9,
+    "sd": 28.3,
+    "n": 37
+   },
+   "approach_fear": {
+    "mean": 58.5,
+    "sd": 28.7,
+    "n": 15
+   },
+   "approach_avoidance": {
+    "mean": 67.1,
+    "sd": 32.9,
+    "n": 22
+   }
+  }
+ },
+ {
+  "id": "Sp_298",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.6,
+  "ratings": {
+   "fear": {
+    "mean": 8.9,
+    "sd": 20.6,
+    "n": 48
+   },
+   "disgust": {
+    "mean": 8.5,
+    "sd": 18.3,
+    "n": 48
+   },
+   "approach_fear": {
+    "mean": 12.9,
+    "sd": 26.5,
+    "n": 27
+   },
+   "approach_avoidance": {
+    "mean": 6.8,
+    "sd": 22.6,
+    "n": 21
+   }
+  }
+ },
+ {
+  "id": "Sp_301",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 27.9,
+  "ratings": {
+   "fear": {
+    "mean": 70.2,
+    "sd": 23.8,
+    "n": 40
+   },
+   "disgust": {
+    "mean": 72.1,
+    "sd": 24.2,
+    "n": 40
+   },
+   "approach_fear": {
+    "mean": 55.9,
+    "sd": 32.7,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 40.7,
+    "sd": 32.2,
+    "n": 17
+   }
+  }
+ },
+ {
+  "id": "Sp_306",
+  "processing": null,
+  "quality": "Good",
+  "glb_mb": 40.5,
+  "ratings": {
+   "fear": {
+    "mean": 18.8,
+    "sd": 29.0,
+    "n": 38
+   },
+   "disgust": {
+    "mean": 16.9,
+    "sd": 27.6,
+    "n": 38
+   },
+   "approach_fear": {
+    "mean": 19.1,
+    "sd": 34.6,
+    "n": 23
+   },
+   "approach_avoidance": {
+    "mean": 7.5,
+    "sd": 13.6,
+    "n": 15
+   }
+  }
+ }
+]
