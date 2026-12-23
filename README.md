@@ -54,7 +54,7 @@ Models and photos share their ID (`Sp_004.glb` belongs to `Sp_004.jpg`).
 
 ## Catalog
 
-Ratings are mean ± standard deviation across participants (0 to 100). Approach ratings come from a subset of participants. For an interactive version with 3D previews, sorting and search, open the [online catalog](https://univiemops.github.io/phobias_3D/).
+Ratings are mean ± standard deviation across participants (0 to 100). Approach ratings come from a subset of participants.
 
 <!-- CATALOG:START -->
 | Photo | ID | Fear | Disgust | Approach fear | Approach avoid. | Download |
