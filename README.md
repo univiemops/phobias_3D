@@ -9,11 +9,15 @@
   For research on arachnophobia and exposure therapy.
 </p>
 
+<p align="center">
+  <a href="https://univiemops.github.io/phobias_3D/"><b>Browse the interactive catalog</b></a>
+</p>
+
 ---
 
 ## Overview
 
-Each spider in this dataset exists as a source photograph, a 3D model generated from that single photo (Tripo 3D, GLB with 2K textures and no PBR) and a set of ratings collected from human participants. The [research report](./REPORT.md) documents how the 114 models were selected, generated and quality-checked.
+Each spider in this dataset exists as a source photograph, a 3D model generated from that single photo (Tripo 3D, GLB with 2K textures and no PBR) and a set of ratings collected from human participants. The [research report](./REPORT.md) documents how the 114 models were selected, generated and quality-checked. An interactive version of the catalog, with search, sorting and a 3D viewer in the browser, is available at <https://univiemops.github.io/phobias_3D/>.
 
 ### Data source
 
@@ -54,7 +58,7 @@ Models and photos share their ID (`Sp_004.glb` belongs to `Sp_004.jpg`).
 
 ## Catalog
 
-Ratings are mean ± standard deviation across participants (0 to 100). Approach ratings come from a subset of participants.
+Ratings are mean ± standard deviation across participants (0 to 100). Approach ratings come from a subset of participants. The same catalog is available as an [interactive web page](https://univiemops.github.io/phobias_3D/), with search, sorting and an in-browser 3D viewer.
 
 <!-- CATALOG:START -->
 | Photo | ID | Fear | Disgust | Approach fear | Approach avoid. | Download |
