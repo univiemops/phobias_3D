@@ -9,13 +9,6 @@
   For research on arachnophobia and exposure therapy.
 </p>
 
-<p align="center">
-  <a href="https://univiemops.github.io/phobias_3D/"><b>Browse the catalog</b></a> ·
-  <a href="./REPORT.md">Research report</a> ·
-  <a href="./3DViewer/">Local 3D viewer</a> ·
-  <a href="./data/">Data</a>
-</p>
-
 ---
 
 ## Overview
